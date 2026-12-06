@@ -1,5 +1,5 @@
 {
-  "version": "20261206T150217Z",
+  "version": "20261206T234928Z",
   "generatedAt": "2026-12-06",
   "appVersion": "1.0.0",
   "sources": [
@@ -22,8 +22,8 @@
         "assets/mods/bmw-m5-f90-2.webp",
         "assets/mods/bmw-m5-f90-3.webp"
       ],
-      "downloads": "22.4K",
-      "downloadsFull": "22450",
+      "downloads": "22.5K",
+      "downloadsFull": "22491",
       "rating": 4.0,
       "ratings": "45 оценок",
       "author": "bubon",
@@ -416,7 +416,7 @@
         "assets/mods/bmw-m5-e60-1.webp"
       ],
       "downloads": "14.9K",
-      "downloadsFull": "14935",
+      "downloadsFull": "14950",
       "rating": 4.0,
       "ratings": "34 оценки",
       "author": "bubon",
@@ -778,7 +778,7 @@
         "assets/mods/bmw-m5-g90-3.webp"
       ],
       "downloads": "11.3K",
-      "downloadsFull": "11316",
+      "downloadsFull": "11335",
       "rating": 4.0,
       "ratings": "20 оценок",
       "author": "bubon",
@@ -952,8 +952,8 @@
       "gallery": [
         "assets/mods/udc-1.webp"
       ],
-      "downloads": "5.9K",
-      "downloadsFull": "5911",
+      "downloads": "6K",
+      "downloadsFull": "5954",
       "rating": 5.0,
       "ratings": "1 оценка",
       "author": "ULTIMATE DRAG COMPLEX",
@@ -991,8 +991,8 @@
         "assets/mods/el-capitan-1.webp",
         "assets/mods/el-capitan-2.webp"
       ],
-      "downloads": "267",
-      "downloadsFull": "267",
+      "downloads": "273",
+      "downloadsFull": "273",
       "rating": 5.0,
       "ratings": "1 оценка",
       "author": "superplayart",
@@ -1041,7 +1041,7 @@
       "size": "39 МБ",
       "sizeBytes": 40550309,
       "source": "ModLand",
-      "updated": "22 ноя 2026",
+      "updated": "15 ноя 2026",
       "gameVersion": "0.40.x",
       "configs": [],
       "configGroups": [],
@@ -1119,8 +1119,8 @@
         "assets/mods/citta-di-aria-gran-turismo-4-1.webp",
         "assets/mods/citta-di-aria-gran-turismo-4-2.webp"
       ],
-      "downloads": "231",
-      "downloadsFull": "231",
+      "downloads": "232",
+      "downloadsFull": "232",
       "rating": 3.0,
       "ratings": "1 оценка",
       "author": "superplayart",
