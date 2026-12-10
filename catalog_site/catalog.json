@@ -1,5 +1,5 @@
 {
-  "version": "20261210T020926Z",
+  "version": "20261210T214904Z",
   "generatedAt": "2026-12-10",
   "appVersion": "1.0.0",
   "sources": [
@@ -23,7 +23,7 @@
         "assets/mods/bmw-m5-f90-3.webp"
       ],
       "downloads": "22.7K",
-      "downloadsFull": "22683",
+      "downloadsFull": "22726",
       "rating": 4.0,
       "ratings": "45 оценок",
       "author": "bubon",
@@ -415,8 +415,8 @@
       "gallery": [
         "assets/mods/bmw-m5-e60-1.webp"
       ],
-      "downloads": "15K",
-      "downloadsFull": "15044",
+      "downloads": "15.1K",
+      "downloadsFull": "15060",
       "rating": 4.0,
       "ratings": "34 оценки",
       "author": "bubon",
@@ -778,7 +778,7 @@
         "assets/mods/bmw-m5-g90-3.webp"
       ],
       "downloads": "11.4K",
-      "downloadsFull": "11405",
+      "downloadsFull": "11424",
       "rating": 4.0,
       "ratings": "20 оценок",
       "author": "bubon",
@@ -952,8 +952,8 @@
       "gallery": [
         "assets/mods/udc-1.webp"
       ],
-      "downloads": "6.1K",
-      "downloadsFull": "6144",
+      "downloads": "6.2K",
+      "downloadsFull": "6170",
       "rating": 5.0,
       "ratings": "1 оценка",
       "author": "ULTIMATE DRAG COMPLEX",
@@ -1032,8 +1032,8 @@
         "assets/mods/pod-race-gran-turismo-tokyo-geneva-3.webp",
         "assets/mods/pod-race-gran-turismo-tokyo-geneva-4.webp"
       ],
-      "downloads": "234",
-      "downloadsFull": "234",
+      "downloads": "237",
+      "downloadsFull": "237",
       "rating": 4.0,
       "ratings": "0 оценок",
       "author": "superplayart",
@@ -1119,8 +1119,8 @@
         "assets/mods/citta-di-aria-gran-turismo-4-1.webp",
         "assets/mods/citta-di-aria-gran-turismo-4-2.webp"
       ],
-      "downloads": "235",
-      "downloadsFull": "235",
+      "downloads": "239",
+      "downloadsFull": "239",
       "rating": 3.0,
       "ratings": "1 оценка",
       "author": "superplayart",
@@ -1167,7 +1167,7 @@
       "size": "73 МБ",
       "sizeBytes": 76867678,
       "source": "ModLand",
-      "updated": "26 ноя 2026",
+      "updated": "19 ноя 2026",
       "gameVersion": "0.40.x",
       "configs": [],
       "configGroups": [],
