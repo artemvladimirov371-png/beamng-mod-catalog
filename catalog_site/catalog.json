@@ -1,5 +1,5 @@
 {
-  "version": "20261217T121424Z",
+  "version": "20261217T214302Z",
   "generatedAt": "2026-12-17",
   "appVersion": "1.0.0",
   "sources": [
@@ -22,8 +22,8 @@
         "assets/mods/bmw-m5-f90-2.webp",
         "assets/mods/bmw-m5-f90-3.webp"
       ],
-      "downloads": "23.2K",
-      "downloadsFull": "23243",
+      "downloads": "23.3K",
+      "downloadsFull": "23321",
       "rating": 4.0,
       "ratings": "45 оценок",
       "author": "bubon",
@@ -416,7 +416,7 @@
         "assets/mods/bmw-m5-e60-1.webp"
       ],
       "downloads": "15.3K",
-      "downloadsFull": "15270",
+      "downloadsFull": "15306",
       "rating": 4.0,
       "ratings": "34 оценки",
       "author": "bubon",
@@ -777,8 +777,8 @@
         "assets/mods/bmw-m5-g90-2.webp",
         "assets/mods/bmw-m5-g90-3.webp"
       ],
-      "downloads": "11.6K",
-      "downloadsFull": "11627",
+      "downloads": "11.7K",
+      "downloadsFull": "11656",
       "rating": 4.0,
       "ratings": "20 оценок",
       "author": "bubon",
@@ -952,8 +952,8 @@
       "gallery": [
         "assets/mods/udc-1.webp"
       ],
-      "downloads": "6.4K",
-      "downloadsFull": "6430",
+      "downloads": "6.5K",
+      "downloadsFull": "6452",
       "rating": 5.0,
       "ratings": "1 оценка",
       "author": "ULTIMATE DRAG COMPLEX",
@@ -1167,7 +1167,7 @@
       "size": "73 МБ",
       "sizeBytes": 76867678,
       "source": "ModLand",
-      "updated": "26 ноя 2026",
+      "updated": "19 ноя 2026",
       "gameVersion": "0.40.x",
       "configs": [],
       "configGroups": [],
